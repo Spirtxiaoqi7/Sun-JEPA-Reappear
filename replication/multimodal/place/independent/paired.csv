@@ -1,0 +1,5 @@
+episodes,case,measure,pp,low,high,positive_seeds
+20,native,ok,-3.0303,-6.0606,-0.3788,0
+20,native,strict,-0.1894,-1.3258,0.7576,0
+20,shift,ok,-1.8182,-3.1061,-0.5682,0
+20,shift,strict,-0.5303,-1.0227,-0.0379,0

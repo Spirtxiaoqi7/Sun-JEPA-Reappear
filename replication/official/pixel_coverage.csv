@@ -1,0 +1,7 @@
+mode,recipe,n,episode,start_row,goal_row,both_rows,pair_rows,supervised_rows,start_pixels,goal_pixels,both_pixels,pair_pixels,supervised_pixels
+moderate,released_recipe,900,900,898,784,782,782,640,898,788,786,783,641
+moderate,episode_excluded,900,0,0,0,0,0,0,3,0,0,0,0
+strict,released_recipe,900,900,897,769,767,767,615,897,772,770,767,615
+strict,episode_excluded,900,0,0,0,0,0,0,0,0,0,0,0
+short,released_recipe,0,0,0,0,0,0,0,0,0,0,0,0
+short,episode_excluded,0,0,0,0,0,0,0,0,0,0,0,0

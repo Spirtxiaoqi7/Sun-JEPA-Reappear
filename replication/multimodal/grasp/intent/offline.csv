@@ -1,0 +1,13 @@
+mode,arm,repeats,scenes_commands,seeds,mean_ordered_pct,random_05,random_95,mean_cmd_delta_cm_s,mean_heading_switch_pct
+hybrid,fixed,1,1280,5,100.0,,,10.1837,0.0
+hybrid,local,1,1280,5,100.0,,,12.92623,0.0
+hybrid,random,64,1280,5,47.6367,29.1641,63.1094,-0.07908,0.0
+hybrid,scaled_fixed,1,1280,5,100.0,,,12.2971,0.0
+hybrid,scaled_random,64,1280,5,47.0508,28.9023,62.1523,-0.10104,0.0
+hybrid,sentence,1,1280,5,100.0,,,14.52684,0.0
+vla,fixed,1,1280,5,96.875,,,13.06255,0.0
+vla,local,1,1280,5,97.0312,,,13.38386,0.0
+vla,random,64,1280,5,40.8423,12.9102,67.2109,0.18943,0.0
+vla,scaled_fixed,1,1280,5,96.875,,,13.31743,0.0
+vla,scaled_random,64,1280,5,40.564,12.7422,66.6289,0.19394,0.0
+vla,sentence,1,1280,5,97.6562,,,14.10705,0.0

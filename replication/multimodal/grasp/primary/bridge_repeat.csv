@@ -1,0 +1,6 @@
+seed,weight_max_difference,actions_bit_equal,states_bit_equal,direct_success,zero_success
+19,0.0,True,True,242,242
+47,0.0,True,True,236,236
+83,0.0,True,True,233,233
+109,0.0,True,True,233,233
+173,0.0,True,True,240,240

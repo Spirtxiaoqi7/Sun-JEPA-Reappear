@@ -1,0 +1,5 @@
+when,identical_words,identical_tokens,n,typed_success,spoken_success,changed,lost,gained
+cue,False,False,80,63,65,2,0,2
+cue,True,True,800,435,435,0,0,0
+initial,False,False,80,60,61,11,5,6
+initial,True,True,720,588,588,0,0,0

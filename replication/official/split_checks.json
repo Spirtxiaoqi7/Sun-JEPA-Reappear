@@ -1,0 +1,22 @@
+{
+  "training": 512,
+  "probe": 96,
+  "all_six_manifests": 390,
+  "strict": 278,
+  "pair_intersections": {
+    "train_probe": 0,
+    "train_nontraining": 0,
+    "probe_test": 0
+  },
+  "strict_per_list": {
+    "0": 100,
+    "1": 100,
+    "42": 100
+  },
+  "strict_between_lists": {
+    "0_1": 7,
+    "0_42": 9,
+    "1_42": 6
+  },
+  "action_rows": 46997
+}

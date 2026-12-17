@@ -1,0 +1,13 @@
+case,model,n,red_success,red_strict
+id,vla,1320,1270,1247
+id,hybrid,1320,1267,1253
+id,fixed,1320,1268,1248
+geometry,vla,1320,1256,1194
+geometry,hybrid,1320,1227,1183
+geometry,fixed,1320,1230,1197
+shift,vla,1320,1209,672
+shift,hybrid,1320,1188,663
+shift,fixed,1320,1189,857
+native,vla,264,251,228
+native,hybrid,264,248,234
+native,fixed,264,247,230

@@ -1,0 +1,10 @@
+run,plan_updates,confirmed_updates,status,evaluation
+F3072,2200,2200,trained,not_run
+A3072,2200,2200,trained,not_run
+A3073,2200,400,interrupted,not_run
+F3073,2200,0,not_started,not_run
+A3074,2200,0,not_started,not_run
+F3074,2200,0,not_started,not_run
+T3072,,0,not_started,not_run
+T3073,,0,not_started,not_run
+T3074,,0,not_started,not_run

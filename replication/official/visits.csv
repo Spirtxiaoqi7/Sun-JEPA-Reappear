@@ -1,0 +1,5 @@
+mode,group,n,hits,visits,positive_lr_visits,distinct_windows_x_seeds,distinct_hits,distinct_visits,visits_0,visits_1,visits_2,visits_3,visits_4
+strict,single_task,900,615,615,615,861,591,591,285,615,0,0,0
+moderate,single_task,900,640,640,638,858,618,618,260,640,0,0,0
+strict,four_task,900,615,1873,1873,861,591,1801,285,0,0,587,28
+moderate,four_task,900,640,1957,1957,858,618,1891,260,0,0,603,37

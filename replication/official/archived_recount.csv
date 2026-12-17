@@ -1,0 +1,61 @@
+task,mode,model,passed,n,mean_pct,sample_sd_pp,sd_over,distinct_start_goals
+cube,moderate,SADL+INTACT four_task direct,900,900,100.0,0.0,training_seeds,300
+cube,moderate,SADL+INTACT four_task guarded_a,893,900,99.222222,0.19245,training_seeds,300
+cube,moderate,SADL+INTACT single_task direct,900,900,100.0,0.0,training_seeds,300
+cube,moderate,SADL+INTACT single_task guarded_a,895,900,99.444444,0.509175,training_seeds,300
+cube,moderate,dinov2-no-proprio-lewm,134,300,44.666667,2.516611,evaluation_seeds,300
+cube,moderate,gcbc-joint-lewm,53,300,17.666667,6.429101,evaluation_seeds,300
+cube,moderate,official,151,300,50.333333,3.785939,evaluation_seeds,300
+cube,moderate,random,47,300,15.666667,6.027714,evaluation_seeds,300
+cube,strict,SADL+INTACT four_task direct,777,900,86.333333,0.333333,training_seeds,300
+cube,strict,SADL+INTACT four_task guarded_a,767,900,85.222222,0.693889,training_seeds,300
+cube,strict,SADL+INTACT single_task direct,778,900,86.444444,0.509175,training_seeds,300
+cube,strict,SADL+INTACT single_task guarded_a,768,900,85.333333,1.0,training_seeds,300
+cube,strict,dinov2-no-proprio-lewm,39,300,13.0,3.0,evaluation_seeds,300
+cube,strict,gcbc-joint-lewm,11,300,3.666667,2.081666,evaluation_seeds,300
+cube,strict,official,66,300,22.0,4.358899,evaluation_seeds,300
+cube,strict,random,18,300,6.0,2.645751,evaluation_seeds,300
+pusht,moderate,SADL+INTACT four_task direct,774,900,86.0,0.57735,training_seeds,300
+pusht,moderate,SADL+INTACT four_task guarded_a,789,900,87.666667,1.527525,training_seeds,300
+pusht,moderate,SADL+INTACT single_task direct,778,900,86.444444,1.01835,training_seeds,300
+pusht,moderate,SADL+INTACT single_task guarded_a,814,900,90.444444,0.3849,training_seeds,300
+pusht,moderate,dinov2-no-proprio-lewm,22,300,7.333333,4.041452,evaluation_seeds,300
+pusht,moderate,gcbc-joint-lewm,16,300,5.333333,3.511885,evaluation_seeds,300
+pusht,moderate,official,261,300,87.0,1.0,evaluation_seeds,300
+pusht,moderate,random,12,300,4.0,1.0,evaluation_seeds,300
+pusht,strict,SADL+INTACT four_task direct,665,900,73.888889,1.677741,training_seeds,300
+pusht,strict,SADL+INTACT four_task guarded_a,662,900,73.555556,2.545875,training_seeds,300
+pusht,strict,SADL+INTACT single_task direct,684,900,76.0,1.154701,training_seeds,300
+pusht,strict,SADL+INTACT single_task guarded_a,697,900,77.444444,2.589151,training_seeds,300
+pusht,strict,dinov2-no-proprio-lewm,26,300,8.666667,1.527525,evaluation_seeds,300
+pusht,strict,gcbc-joint-lewm,22,300,7.333333,1.527525,evaluation_seeds,300
+pusht,strict,official,211,300,70.333333,5.033223,evaluation_seeds,300
+pusht,strict,random,15,300,5.0,1.732051,evaluation_seeds,300
+reacher,moderate,SADL+INTACT four_task direct,867,900,96.333333,1.452966,training_seeds,300
+reacher,moderate,SADL+INTACT four_task guarded_a,819,900,91.0,1.0,training_seeds,300
+reacher,moderate,SADL+INTACT single_task direct,876,900,97.333333,2.027588,training_seeds,300
+reacher,moderate,SADL+INTACT single_task guarded_a,846,900,94.0,3.480102,training_seeds,300
+reacher,moderate,official,239,300,79.666667,0.57735,evaluation_seeds,300
+reacher,moderate,random,22,300,7.333333,2.081666,evaluation_seeds,300
+reacher,strict,SADL+INTACT four_task direct,883,900,98.111111,0.7698,training_seeds,300
+reacher,strict,SADL+INTACT four_task guarded_a,854,900,94.888889,0.3849,training_seeds,300
+reacher,strict,SADL+INTACT single_task direct,886,900,98.444444,0.19245,training_seeds,300
+reacher,strict,SADL+INTACT single_task guarded_a,869,900,96.555556,1.953155,training_seeds,300
+reacher,strict,official,261,300,87.0,1.0,evaluation_seeds,300
+reacher,strict,random,24,300,8.0,6.244998,evaluation_seeds,300
+tworoom,moderate,SADL+INTACT four_task direct,894,900,99.333333,0.333333,training_seeds,286
+tworoom,moderate,SADL+INTACT four_task guarded_a,897,900,99.666667,0.0,training_seeds,286
+tworoom,moderate,SADL+INTACT single_task direct,892,900,99.111111,0.96225,training_seeds,286
+tworoom,moderate,SADL+INTACT single_task guarded_a,885,900,98.333333,1.763834,training_seeds,286
+tworoom,moderate,dinov2-no-proprio-lewm,131,300,43.666667,8.962886,evaluation_seeds,286
+tworoom,moderate,gcbc-joint-lewm,48,300,16.0,3.0,evaluation_seeds,286
+tworoom,moderate,official,249,300,83.0,5.291503,evaluation_seeds,286
+tworoom,moderate,random,20,300,6.666667,1.154701,evaluation_seeds,286
+tworoom,strict,SADL+INTACT four_task direct,858,900,95.333333,1.20185,training_seeds,287
+tworoom,strict,SADL+INTACT four_task guarded_a,888,900,98.666667,0.881917,training_seeds,287
+tworoom,strict,SADL+INTACT single_task direct,857,900,95.222222,1.677741,training_seeds,287
+tworoom,strict,SADL+INTACT single_task guarded_a,885,900,98.333333,1.452966,training_seeds,287
+tworoom,strict,dinov2-no-proprio-lewm,77,300,25.666667,2.081666,evaluation_seeds,287
+tworoom,strict,gcbc-joint-lewm,20,300,6.666667,1.154701,evaluation_seeds,287
+tworoom,strict,official,154,300,51.333333,3.21455,evaluation_seeds,287
+tworoom,strict,random,5,300,1.666667,2.886751,evaluation_seeds,287

@@ -1,0 +1,79 @@
+{
+  "offset": 1024,
+  "axis": 0,
+  "measurements": {
+    "current": {
+      "normal": {
+        "rows": 100,
+        "total": 18907.110723774054,
+        "centered": 18280.535222911174,
+        "f": 0.9668603251963286
+      },
+      "translated": {
+        "rows": 100,
+        "total": 104885462.81993322,
+        "centered": 18280.535222911174,
+        "f": 0.00017429045676515815
+      }
+    },
+    "goal": {
+      "normal": {
+        "rows": 100,
+        "total": 18939.685214784306,
+        "centered": 16107.259691330379,
+        "f": 0.8504502323384479
+      },
+      "translated": {
+        "rows": 100,
+        "total": 104790586.24424723,
+        "centered": 16107.259691330379,
+        "f": 0.00015370903311665203
+      }
+    },
+    "combined": {
+      "normal": {
+        "rows": 200,
+        "total": 37846.79593855836,
+        "centered": 35108.94011668142,
+        "f": 0.9276595084476462
+      },
+      "translated": {
+        "rows": 200,
+        "total": 209676049.06418043,
+        "centered": 35108.94011668142,
+        "f": 0.00016744373176325356
+      }
+    }
+  },
+  "actions": {
+    "normal": {
+      "n": 1000,
+      "changed": 0,
+      "max_abs": 0.0,
+      "mae": 0.0,
+      "first_changed": 0
+    },
+    "translate_restore": {
+      "n": 1000,
+      "changed": 0,
+      "max_abs": 0.0,
+      "mae": 0.0,
+      "first_changed": 0
+    },
+    "translate_only": {
+      "n": 1000,
+      "changed": 1000,
+      "max_abs": 1.7791791558265686,
+      "mae": 0.3037318921406986,
+      "first_changed": 200
+    },
+    "revert": {
+      "n": 1000,
+      "changed": 0,
+      "max_abs": 0.0,
+      "mae": 0.0,
+      "first_changed": 0
+    }
+  },
+  "initial_vs_recorded_max": 0.0
+}

@@ -1,0 +1,15 @@
+camera,a,b,pp,lo,hi
+distractor,green,red_blue,-87.68939,-93.56061,-80.68182
+distractor,green_soft,green_threshold,2.08333,0.0,5.49242
+distractor,green,clean,-88.25758,-94.12879,-81.43939
+distractor,red_blue,clean,-0.56818,-2.84091,1.32576
+distractor,green_soft,clean,-85.98485,-92.61364,-78.78788
+distractor,green_threshold,clean,-88.06818,-93.93939,-81.25
+distractor,whole,clean,-88.25758,-94.12879,-81.43939
+grey_item,green,red_blue,-88.63636,-93.75,-82.76515
+grey_item,green_soft,green_threshold,37.87879,28.59848,46.7803
+grey_item,green,clean,-87.87879,-93.56061,-81.25
+grey_item,red_blue,clean,0.75758,-0.94697,2.65152
+grey_item,green_soft,clean,-44.31818,-54.35606,-34.65909
+grey_item,green_threshold,clean,-82.19697,-88.82576,-75.18939
+grey_item,whole,clean,-87.5,-93.18182,-80.87121

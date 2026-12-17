@@ -1,0 +1,17 @@
+model,condition,section,ok,wrong,timeout,same_movement,same_outcome,followed_received_color,n,distinct_seeds,unique_paired_commands
+vla,normal,unchanged,639,0,641,1280,1280,639,1280,5,256
+vla,wrong_text,different,0,639,641,1280,1280,639,1280,5,256
+vla,shuffle_text,unchanged,335,0,315,650,650,335,650,5,130
+vla,shuffle_text,different,0,327,303,630,630,327,630,5,126
+vla,no_text,all,1,1,1278,1280,1280,,1280,5,256
+vla,swap_rgb,all,0,606,674,,,,1280,5,256
+vla,shuffle_rgb,all,39,27,1214,,,,1280,5,256
+vla,negation,all,0,6,1274,,,,1280,5,256
+hybrid,normal,unchanged,1161,0,119,1280,1280,1161,1280,5,256
+hybrid,wrong_text,different,0,1161,119,1280,1280,1161,1280,5,256
+hybrid,shuffle_text,unchanged,584,0,66,650,650,584,650,5,130
+hybrid,shuffle_text,different,0,573,57,630,630,573,630,5,126
+hybrid,no_text,all,0,0,1280,1280,1280,,1280,5,256
+hybrid,swap_rgb,all,0,1162,118,,,,1280,5,256
+hybrid,shuffle_rgb,all,60,52,1168,,,,1280,5,256
+hybrid,negation,all,31,134,1115,,,,1280,5,256

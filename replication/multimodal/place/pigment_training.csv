@@ -1,0 +1,6 @@
+region,rgb,standard_rgb,exact_in_standard,exact_in_randomized,min_max_channel_error,near5_in_randomized,n
+table,166 160 151,147 147 147,0,0,1,33,2200
+red_mat,210 58 50,236 35 34,0,0,3,14,2200
+blue_mat,55 75 210,34 35 236,0,0,2,16,2200
+item,56 188 85,36 218 36,0,0,3,4,2200
+jaw,46 45 46,32 32 32,0,0,1,677,2200

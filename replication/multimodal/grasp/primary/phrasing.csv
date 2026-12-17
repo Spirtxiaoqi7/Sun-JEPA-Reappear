@@ -1,0 +1,25 @@
+index,input,seen,nearest,next,nearest_cos,runner_cos,raw_nearest,raw_cos,normal,slow,fast,steady,same_color_advantage
+0,pick up the red block,1,pick up the red block,pick up the red block slowly,1.0,0.512047,pick up the red block,1.0,1.0,0.512047,0.393695,0.368646,1.086439
+1,pick up the blue block,1,pick up the blue block,pick up the blue block quickly,1.0,0.380833,pick up the blue block,1.0,1.0,0.363238,0.380833,0.292045,1.086439
+2,pick up the red block slowly,1,pick up the red block slowly,pick up the red block,1.0,0.512047,pick up the red block slowly,1.0,0.512047,1.0,0.471946,0.4636,1.32264
+3,pick up the blue block slowly,1,pick up the blue block slowly,pick up the blue block quickly,1.0,0.587002,pick up the blue block slowly,1.0,0.363238,1.0,0.587002,0.480247,1.32264
+4,pick up the red block quickly,1,pick up the red block quickly,pick up the red block steadily,1.0,0.479578,pick up the red block quickly,1.0,0.393695,0.471946,1.0,0.479578,1.311015
+5,pick up the blue block quickly,1,pick up the blue block quickly,pick up the blue block slowly,1.0,0.587002,pick up the blue block quickly,1.0,0.380833,0.587002,1.0,0.56294,1.311015
+6,pick up the red block steadily,1,pick up the red block steadily,pick up the red block quickly,1.0,0.479578,pick up the red block steadily,1.0,0.368646,0.4636,0.479578,1.0,1.19798
+7,pick up the blue block steadily,1,pick up the blue block steadily,pick up the blue block quickly,1.0,0.56294,pick up the blue block steadily,1.0,0.292045,0.480247,0.56294,1.0,1.19798
+8,lift the red cube,0,pick up the red block,pick up the red block slowly,0.507829,0.336685,pick up the red block,0.876374,0.507829,0.336685,0.332151,0.267095,0.685864
+9,lift the blue cube,0,pick up the blue block,pick up the blue block quickly,0.424786,0.167761,pick up the blue block,0.877676,0.424786,0.160909,0.167761,0.126479,0.473738
+10,"pick up the red block, go slower",0,pick up the red block slowly,pick up the red block,0.549008,0.387013,pick up the red block slowly,0.940304,0.387013,0.549008,0.267531,0.227389,0.818624
+11,"pick up the blue block, go slower",0,pick up the blue block slowly,pick up the blue block,0.384504,0.33075,pick up the blue block slowly,0.925562,0.33075,0.384504,0.216791,0.189161,0.4936
+12,"pick up the red block, hurry up",0,pick up the red block,pick up the red block slowly,0.53155,0.336759,pick up the red block,0.946423,0.53155,0.336759,0.235367,0.191563,0.609049
+13,"pick up the blue block, hurry up",0,pick up the blue block,pick up the blue block slowly,0.560489,0.353791,pick up the blue block,0.949153,0.560489,0.353791,0.343054,0.240525,0.754578
+14,"pick up the red block, be steady, but not too slow",0,pick up the red block slowly,pick up the red block steadily,0.532644,0.371104,pick up the red block slowly,0.941974,0.268354,0.532644,0.253945,0.371104,0.786886
+15,"pick up the blue block, be steady, but not too slow",0,pick up the blue block slowly,pick up the blue block steadily,0.448707,0.347354,pick up the blue block slowly,0.934353,0.224658,0.448707,0.29992,0.347354,0.635609
+16,pick up the red block carefully and gently,0,pick up the red block quickly,pick up the red block steadily,0.491482,0.432262,pick up the red block quickly,0.921718,0.134061,0.331142,0.491482,0.432262,0.733592
+17,pick up the blue block carefully and gently,0,pick up the blue block quickly,pick up the blue block slowly,0.505832,0.436087,pick up the blue block quickly,0.927342,0.124148,0.436087,0.505832,0.386707,0.724724
+18,pick up the red block rapidly,0,pick up the red block steadily,pick up the red block quickly,0.661938,0.619227,pick up the red block steadily,0.977229,0.399765,0.520823,0.619227,0.661938,1.1063
+19,pick up the blue block rapidly,0,pick up the blue block quickly,pick up the blue block steadily,0.709418,0.626638,pick up the blue block quickly,0.976663,0.278348,0.622429,0.709418,0.626638,1.157096
+20,pick up the red block smoothly,0,pick up the red block steadily,pick up the red block quickly,0.502743,0.471245,pick up the red block steadily,0.950366,0.248061,0.351009,0.471245,0.502743,0.82803
+21,pick up the blue block smoothly,0,pick up the blue block quickly,pick up the blue block steadily,0.617453,0.53693,pick up the blue block quickly,0.960455,0.310882,0.492386,0.617453,0.53693,1.002646
+22,"do not lift the blue block, lift the red block instead",0,pick up the red block quickly,pick up the blue block steadily,0.06613,0.055515,pick up the red block quickly,0.86427,-0.093717,-0.003867,0.06613,0.009096,0.010615
+23,"do not lift the red block, lift the blue block instead",0,pick up the red block quickly,pick up the blue block slowly,0.071097,0.035225,pick up the red block quickly,0.867928,-0.106733,0.035225,0.030326,0.017827,-0.035872

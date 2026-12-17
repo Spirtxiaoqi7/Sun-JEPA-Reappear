@@ -1,0 +1,9 @@
+mode,training,n,unique_pairs,unique_episodes,episode_seen,exact_window_start,current_image,goal_image,both_somewhere,pair_same_window,current_action_supervised,pair_as_terminal_goal
+moderate,3072,300,286,276,300,190,300,262,262,262,300,219
+moderate,3073,300,286,276,300,198,299,258,257,257,299,213
+moderate,3074,300,286,276,300,197,299,264,263,263,299,208
+moderate,all,900,286,276,900,585,898,784,782,782,898,640
+strict,3072,300,287,278,300,186,298,257,256,256,298,205
+strict,3073,300,287,278,300,188,299,255,254,254,299,208
+strict,3074,300,287,278,300,185,300,257,257,257,300,202
+strict,all,900,287,278,900,559,897,769,767,767,897,615

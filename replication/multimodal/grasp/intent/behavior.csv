@@ -1,0 +1,9 @@
+arm,n,order,order_margin1,order_margin5,wrong,common_success,order_and_success,duration_and_success,both_and_success,minus_median_ms_if_all_success,normal_median_ms_if_all_success,plus_median_ms_if_all_success
+fixed,1280,1280,1278,272,0,1042,1042,564,564,1500.0,1320.0,1260.0
+sentence,1280,1280,1279,1076,0,981,981,947,947,1920.0,1320.0,1140.0
+local,1280,1280,1278,929,0,874,874,842,842,1740.0,1320.0,1140.0
+random0,1280,544,309,5,0,859,342,84,69,1320.0,1320.0,1380.0
+random1,1280,502,291,11,0,863,318,60,27,1320.0,1320.0,1380.0
+random2,1280,645,318,0,0,919,520,94,55,1320.0,1320.0,1320.0
+scaled_fixed,1280,1280,1278,721,0,980,980,513,513,1560.0,1320.0,1260.0
+scaled_random0,1280,538,340,9,0,747,280,82,66,1320.0,1320.0,1380.0

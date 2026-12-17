@@ -1,0 +1,7 @@
+arm,seed,case,n,steps,exact,nominal_mib,allocated_mib,warnings
+vla,19,shift,176,6920,True,14,2,0
+vla,19,geometry,176,6690,True,14,2,0
+vla,19,id,176,6469,True,14,2,0
+hybrid,19,shift,176,6718,True,14,2,0
+hybrid,19,geometry,176,6652,True,14,2,0
+hybrid,19,id,176,6528,True,14,2,0

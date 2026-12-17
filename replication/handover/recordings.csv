@@ -1,0 +1,10 @@
+group,variant,n,left_touch,left_holds,lift_gt3cm,both_touch,right_after_left,success,ordered,last_pose_ok,last_arm_impulse,last_pad_impulse,last_clear_target,median_lift_m
+train,nominal,10,10,10,10,10,10,9,9,9,0,9,9,0.15783023834228516
+train,uniform,10,10,10,10,10,9,9,9,9,0,9,9,0.15783414244651794
+train,same_state,10,10,10,10,10,9,9,9,9,0,9,9,0.15785565972328186
+holdout,nominal,10,10,10,10,10,10,10,10,10,0,10,10,0.15884748101234436
+holdout,uniform,10,10,10,10,10,10,10,10,10,0,10,10,0.1583857238292694
+holdout,same_state,10,10,10,10,10,10,10,10,10,0,10,10,0.15852463245391846
+all,nominal,20,20,20,20,20,20,19,19,19,0,19,19,0.1585383117198944
+all,uniform,20,20,20,20,20,19,19,19,19,0,19,19,0.15810954570770264
+all,same_state,20,20,20,20,20,19,19,19,19,0,19,19,0.1581469476222992

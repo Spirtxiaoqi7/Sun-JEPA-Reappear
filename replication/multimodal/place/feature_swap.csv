@@ -1,0 +1,13 @@
+camera,patch,n,success,lifted,released,wrong,timeout,both,by_seed
+distractor,clean,528,466,504,497,5,57,218,160/155/151
+distractor,green,528,0,0,0,0,528,0,0/0/0
+distractor,red_blue,528,463,504,496,4,61,215,159/154/150
+distractor,green_soft,528,12,22,21,1,515,4,7/4/1
+distractor,green_threshold,528,1,4,3,1,526,0,0/1/0
+distractor,whole,528,0,0,0,0,528,0,0/0/0
+grey_item,clean,528,466,504,497,5,57,218,160/155/151
+grey_item,green,528,2,56,36,0,526,1,2/0/0
+grey_item,red_blue,528,470,504,495,4,54,220,161/157/152
+grey_item,green_soft,528,232,309,307,0,296,94,85/71/76
+grey_item,green_threshold,528,32,148,140,0,496,4,14/5/13
+grey_item,whole,528,4,57,34,0,524,1,2/0/2

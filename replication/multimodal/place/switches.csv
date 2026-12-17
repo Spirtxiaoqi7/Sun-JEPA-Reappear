@@ -1,0 +1,7 @@
+model,initial,target,n,change_step,earliest_end,constant_success,constant_wrong,ok,wrong,lifted,released
+hybrid,blue,red,264,17,29,233,1,212,21,253,246
+hybrid,red,blue,264,17,29,233,4,204,28,252,249
+hybrid,both,both,528,17,29,466,5,416,49,505,495
+vla,blue,red,264,17,32,233,0,237,0,251,249
+vla,red,blue,264,17,32,233,0,238,0,250,249
+vla,both,both,528,17,32,466,0,475,0,501,498

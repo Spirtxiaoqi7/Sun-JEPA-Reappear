@@ -1,0 +1,16 @@
+method,domain,subset,objects,attempts_per_object,conditions_in_subset,successes_all,min_once,max_once,min_all,max_all
+pi05,ID,all,22,4,4,81,21,22,15,20
+INTACT,ID,all,22,4,4,71,18,22,5,17
+CaP,ID,all,22,4,4,72,18,22,6,18
+pi05,ID,hard_only,22,4,2,81,19,22,15,22
+INTACT,ID,hard_only,22,4,2,71,14,22,5,22
+CaP,ID,hard_only,22,4,2,72,14,22,6,22
+pi05,env,all,22,2,2,39,20,22,17,19
+INTACT,env,all,22,2,2,19,10,19,0,9
+CaP,env,all,22,2,2,26,13,22,4,13
+pi05,env,hard_only,22,2,1,39,17,22,17,22
+INTACT,env,hard_only,22,2,1,19,0,19,0,19
+CaP,env,hard_only,22,2,1,26,4,22,4,22
+pi05,object,all,20,2,2,32,16,20,12,16
+INTACT,object,all,20,2,2,20,10,20,0,10
+CaP,object,all,20,2,2,21,11,20,1,10

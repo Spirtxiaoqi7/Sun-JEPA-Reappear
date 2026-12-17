@@ -1,0 +1,5 @@
+mode,style,n,success,lifted,released,wrong,both
+hybrid,analytic,528,468,508,499,5,220
+hybrid,native,528,498,522,519,3,239
+vla,analytic,528,481,511,504,0,229
+vla,native,528,502,523,517,0,245

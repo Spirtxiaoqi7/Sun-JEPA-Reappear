@@ -1,0 +1,17 @@
+case,a,b,measure,pp,lo,hi,positive_seeds
+id,few_hybrid,few_vla,ok,-2.3864,-3.75,-1.0227,0
+id,few_hybrid,few_vla,strict,-0.5303,-1.0227,-0.0758,0
+id,full_hybrid,few_hybrid,ok,94.697,92.7273,96.5909,3
+id,full_hybrid,few_hybrid,strict,94.1667,90.3788,96.553,3
+id,full_vla,few_vla,ok,92.5,90.6818,94.3182,3
+id,full_vla,few_vla,strict,93.5227,90.7197,95.7197,3
+id,full_hybrid,full_vla,ok,-0.1894,-1.9697,1.5909,1
+id,full_hybrid,full_vla,strict,0.1136,-3.2955,3.1818,2
+shift,few_hybrid,few_vla,ok,-1.2879,-2.3106,-0.3409,0
+shift,few_hybrid,few_vla,strict,-0.4167,-0.9848,0.0,0
+shift,full_hybrid,few_hybrid,ok,88.7879,84.2045,92.8409,3
+shift,full_hybrid,few_hybrid,strict,57.7273,46.7415,68.5985,3
+shift,full_vla,few_vla,ok,89.8485,85.1136,93.9394,3
+shift,full_vla,few_vla,strict,59.6212,49.8485,69.3561,3
+shift,full_hybrid,full_vla,ok,-2.3485,-5.1136,0.5682,0
+shift,full_hybrid,full_vla,strict,-2.3106,-11.8182,9.9631,1

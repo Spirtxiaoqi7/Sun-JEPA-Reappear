@@ -1,0 +1,13 @@
+episodes,model,seed,case,n,ok,strict,lifted,released,wrong,both,both_strict
+20,hybrid,19,native,176,0,0,6,5,1,0,0
+20,hybrid,19,shift,880,10,2,64,60,7,1,0
+20,vla,19,native,176,5,0,20,18,0,2,0
+20,vla,19,shift,880,19,6,129,118,0,3,0
+20,vla,47,native,176,9,1,25,23,0,2,0
+20,vla,47,shift,880,26,6,165,152,1,2,0
+20,hybrid,47,native,176,3,0,10,10,2,1,0
+20,hybrid,47,shift,880,10,2,69,64,4,1,0
+20,hybrid,83,native,176,2,1,14,11,2,0,0
+20,hybrid,83,shift,880,6,0,54,48,5,1,0
+20,vla,83,native,176,7,1,23,20,0,2,0
+20,vla,83,shift,880,29,6,136,128,0,4,0

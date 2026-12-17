@@ -1,0 +1,7 @@
+a,b,domain,n_per_policy,success_a,success_b,net,pp,independent_low,independent_high,both_min_if_paired,both_max_if_paired
+INTACT,pi05,ID,88,71,81,-10,-11.36364,-21.65233,-1.12952,64,71
+INTACT,pi05,env,44,19,39,-20,-45.45455,-60.3986,-26.16369,14,19
+INTACT,pi05,object,40,20,32,-12,-30.0,-47.58705,-9.09947,12,20
+INTACT,CaP,ID,88,71,72,-1,-1.13636,-12.70971,10.46363,55,71
+INTACT,CaP,env,44,19,26,-7,-15.90909,-34.80424,4.79169,1,19
+INTACT,CaP,object,40,20,21,-1,-2.5,-23.26486,18.57447,1,20

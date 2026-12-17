@@ -1,0 +1,13 @@
+test,target,n,pp,lo,hi,positive_seeds
+hybrid_change,red,264,-7.9545,-14.0152,-2.2727,0
+vla_change,red,264,1.5152,-3.4091,6.4394,2
+hybrid_minus_vla,red,264,-9.4697,-20.0758,-0.3693,0
+difference_of_changes,red,264,-9.4697,-16.2879,-2.6515,0
+hybrid_change,blue,264,-10.9848,-17.803,-5.303,0
+vla_change,blue,264,1.8939,-3.4091,9.0909,2
+hybrid_minus_vla,blue,264,-12.8788,-21.9697,-5.2936,0
+difference_of_changes,blue,264,-12.8788,-21.2121,-5.6818,0
+hybrid_change,both,528,-9.4697,-14.2045,-5.303,0
+vla_change,both,528,1.7045,-0.7576,5.3078,2
+hybrid_minus_vla,both,528,-11.1742,-19.5076,-3.7879,0
+difference_of_changes,both,528,-11.1742,-16.0985,-6.8182,0

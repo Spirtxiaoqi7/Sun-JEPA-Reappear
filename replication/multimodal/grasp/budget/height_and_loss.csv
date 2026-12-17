@@ -1,0 +1,7 @@
+arm,successful,retained,failed,fail_above_current_range,fail_above_frame_range,fail_command_gap_above42,first_command_above_current_range,any_command_above_current_range,any_command_above_frame_range,failed_then_floor,recovered_final,preloss_height_mm,preloss_servo_gap_mm
+vla,1254,1079,175,175,175,127,282,1254,1254,148,0,148.17464,43.41066
+joint,1257,1248,9,9,9,3,294,1257,1257,4,0,158.05215,41.18864
+hybrid,1231,1231,0,0,0,0,485,1231,1231,0,0,,
+short,1161,1161,0,0,0,0,767,1161,1161,0,0,,
+short_vla,639,172,467,467,435,393,222,639,633,439,1,131.93825,47.64971
+short_joint,611,190,421,421,401,336,192,611,607,391,1,133.80357,45.79837

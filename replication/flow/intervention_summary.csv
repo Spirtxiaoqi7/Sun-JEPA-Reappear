@@ -1,0 +1,7 @@
+variant,n_blocks,total_probes,exact,n,changed,changed_first,mae,peak_arm_rad,peak_gripper,largest_l2
+intact,10,10,10,1120,0,0,0.0,0.0,0.0,0.0
+zero_visual_prediction,10,10,10,1120,0,0,0.0,0.0,0.0,0.0
+zero_action_aux_output,10,10,10,1120,0,0,0.0,0.0,0.0,0.0
+zero_future_queries,10,10,0,1120,1106,138,0.045174690629525574,0.217864990234375,0.48974609375,1.052664400715806
+zero_visual_features,10,10,0,1120,978,116,0.018196597908459972,0.21279840171337128,0.185546875,0.5600731355736972
+recovery,10,10,10,1120,0,0,0.0,0.0,0.0,0.0
